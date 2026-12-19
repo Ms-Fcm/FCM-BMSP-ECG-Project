@@ -1,0 +1,7 @@
+task,family,fit_seconds
+aami5,logreg,2.0742934999998397
+aami5,random_forest,24.185772099999667
+aami5,hist_gradient_boosting,29.66469329999927
+veb_binary,logreg,0.8403926999999385
+veb_binary,random_forest,20.624497600001632
+veb_binary,hist_gradient_boosting,26.629703500002506

@@ -1,0 +1,34 @@
+{
+  "note": "Secondary sensitivity analysis only. Threshold chosen to maximise F1 on DS1 OOF predictions and then evaluated once on DS2; headline binary results use the pre-specified 0.5 threshold.",
+  "best_oof_threshold": 0.83,
+  "oof_metrics_at_best_threshold": {
+    "precision": 0.808215297450425,
+    "recall": 0.753167898627244,
+    "f1": 0.779721235310194
+  },
+  "ds2_metrics_at_oof_threshold": {
+    "task": "veb_binary",
+    "n": 49668,
+    "accuracy": 0.990557300475155,
+    "balanced_accuracy": 0.9416076139345487,
+    "macro_f1": 0.9594703705075579,
+    "weighted_f1": 0.9903650573394214,
+    "threshold": 0.83,
+    "veb_precision": 0.9661016949152542,
+    "veb_recall": 0.8853681267474371,
+    "veb_f1": 0.9239747122710326,
+    "veb_specificity": 0.9978471011216603,
+    "veb_auroc": 0.995921490579703,
+    "veb_auprc": 0.9731002502514017,
+    "tn": 46349,
+    "fp": 100,
+    "fn": 369,
+    "tp": 2850
+  },
+  "default_threshold_ds2": {
+    "threshold": 0.5,
+    "veb_precision": 0.9346031746031747,
+    "veb_recall": 0.9145697421559491,
+    "veb_f1": 0.9244779400219815
+  }
+}

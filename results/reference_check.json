@@ -1,0 +1,901 @@
+{
+  "meta": {
+    "task_id": "task-2",
+    "owner": "lit-protocol",
+    "access_date": "2026-12-16",
+    "generated_by": "lit-protocol",
+    "workspace": "E:\\Users\\5888\\Documents\\deepseek-harness\\BMSP-ECG-Project",
+    "method": "Crossref REST API, DataCite REST API, NCBI E-utilities (PubMed), PhysioNet pages, MIT-BIH Directory, WFDB/ECG-Kit docs, publisher pages, and read-only WFDB header/annotation scans of data/mitdb; Cross-check against results/dataset_class_counts.csv and docs/eda_summary.md."
+  },
+  "references": [
+    {
+      "id": 1,
+      "key": "moody2001mitdb",
+      "role": "core",
+      "authors": [
+        "George B. Moody",
+        "Roger G. Mark"
+      ],
+      "title": "The impact of the MIT-BIH Arrhythmia Database",
+      "venue": "IEEE Engineering in Medicine and Biology Magazine",
+      "volume": "20",
+      "issue": "3",
+      "pages": "45-50",
+      "year": 2001,
+      "month": "May-Jun",
+      "doi": "10.1109/51.932724",
+      "pmid": "11446209",
+      "url": "https://doi.org/10.1109/51.932724",
+      "verified_against": [
+        "crossref",
+        "pubmed",
+        "physionet-page"
+      ],
+      "notes": "Crossref, PubMed and the PhysioNet MIT-BIH page agree on title, authors, 20(3):45-50, 2001."
+    },
+    {
+      "id": 2,
+      "key": "mitdb2005",
+      "role": "core",
+      "type": "dataset",
+      "authors": [
+        "George Moody",
+        "Roger Mark"
+      ],
+      "title": "MIT-BIH Arrhythmia Database",
+      "venue": "PhysioNet",
+      "version": "1.0.0",
+      "year": 2005,
+      "published": "2005-02-24",
+      "doi": "10.13026/C2F305",
+      "latest_doi": "10.13026/dwn9-vt73",
+      "url": "https://physionet.org/content/mitdb/1.0.0/",
+      "license": "Open Data Commons Attribution License v1.0 (ODC-By 1.0)",
+      "license_url": "https://physionet.org/content/mitdb/view-license/1.0.0/",
+      "rrid": "SCR_007345",
+      "verified_against": [
+        "datacite",
+        "physionet-page",
+        "physionet-license-page"
+      ],
+      "notes": "DataCite: publisher PhysioNet, publicationYear 2005, version 1.0.0. DataCite 'Issued=1992' is a historical date; the page says Published Feb. 24, 2005. Use version DOI 10.13026/C2F305. Also cite moody2001mitdb."
+    },
+    {
+      "id": 3,
+      "key": "goldberger2000",
+      "role": "core",
+      "authors": [
+        "Ary L. Goldberger",
+        "Luis A. N. Amaral",
+        "Leon Glass",
+        "Jeffrey M. Hausdorff",
+        "Plamen Ch. Ivanov",
+        "Roger G. Mark",
+        "Joseph E. Mietus",
+        "George B. Moody",
+        "Chung-Kang Peng",
+        "H. Eugene Stanley"
+      ],
+      "title": "PhysioBank, PhysioToolkit, and PhysioNet: components of a new research resource for complex physiologic signals",
+      "venue": "Circulation",
+      "volume": "101",
+      "issue": "23",
+      "pages": "e215-e220",
+      "year": 2000,
+      "date": "2000-06-13",
+      "doi": "10.1161/01.CIR.101.23.e215",
+      "pmid": "10851218",
+      "url": "https://doi.org/10.1161/01.CIR.101.23.e215",
+      "verified_against": [
+        "crossref",
+        "pubmed"
+      ],
+      "notes": "PubMed gives the full title (with subtitle) and pages E215-20; Crossref stores only 'PhysioBank, PhysioToolkit, and PhysioNet' and no page range."
+    },
+    {
+      "id": 4,
+      "key": "dechazal2004",
+      "role": "core",
+      "authors": [
+        "Philip de Chazal",
+        "M. O'Dwyer",
+        "Richard B. Reilly"
+      ],
+      "title": "Automatic classification of heartbeats using ECG morphology and heartbeat interval features",
+      "venue": "IEEE Transactions on Biomedical Engineering",
+      "volume": "51",
+      "issue": "7",
+      "pages": "1196-1206",
+      "year": 2004,
+      "month": "Jul",
+      "doi": "10.1109/TBME.2004.827359",
+      "pmid": "15248536",
+      "url": "https://doi.org/10.1109/TBME.2004.827359",
+      "verified_against": [
+        "crossref",
+        "pubmed",
+        "openalex"
+      ],
+      "notes": "Protocol source: 44 non-pacemaker MIT-BIH recordings, two datasets of 22 recordings (~50,000 beats each); five EC57:1998 classes. Full text not read directly (IEEE paywall; TARA green-OA returned 403). Abstract reports DS2: SVEB Se 75.9%, +P 38.5%, FPR 4.7%; VEB Se 77.7%, +P 81.9%, FPR 1.2%. OpenAlex confirms the published author names as Philip de Chazal, M. O'Dwyer, Richard B. Reilly (no expanded given name for M. O'Dwyer verified)."
+    },
+    {
+      "id": 5,
+      "key": "dechazal2006",
+      "role": "core",
+      "authors": [
+        "Philip de Chazal",
+        "Richard B. Reilly"
+      ],
+      "title": "A patient-adapting heartbeat classifier using ECG morphology and heartbeat interval features",
+      "venue": "IEEE Transactions on Biomedical Engineering",
+      "volume": "53",
+      "issue": "12",
+      "pages": "2535-2543",
+      "year": 2006,
+      "month": "Dec",
+      "doi": "10.1109/TBME.2006.883802",
+      "pmid": "17153211",
+      "url": "https://doi.org/10.1109/TBME.2006.883802",
+      "verified_against": [
+        "crossref",
+        "pubmed",
+        "openalex"
+      ],
+      "notes": "The real 2006 follow-up. PubMed issue string is '12 Pt 1'. No 2006 Physiological Measurement de Chazal/Reilly heartbeat paper was found in PubMed or Crossref."
+    },
+    {
+      "id": 6,
+      "key": "pantompkins1985",
+      "role": "core",
+      "authors": [
+        "Jiapu Pan",
+        "Willis J. Tompkins"
+      ],
+      "title": "A real-time QRS detection algorithm",
+      "venue": "IEEE Transactions on Biomedical Engineering",
+      "volume": "BME-32",
+      "issue": "3",
+      "pages": "230-236",
+      "year": 1985,
+      "month": "Mar",
+      "doi": "10.1109/TBME.1985.325532",
+      "pmid": "3997178",
+      "url": "https://doi.org/10.1109/TBME.1985.325532",
+      "verified_against": [
+        "crossref",
+        "pubmed"
+      ],
+      "notes": "Pages are 230-236 (not 230-237)."
+    },
+    {
+      "id": 7,
+      "key": "aamiEC57",
+      "role": "core",
+      "type": "standard",
+      "designation": "ANSI/AAMI EC57:2012/(R)2020",
+      "title": "Testing and reporting performance results of cardiac rhythm and ST segment measurement algorithms",
+      "publisher": "Association for the Advancement of Medical Instrumentation (AAMI)",
+      "year": 2012,
+      "approved": "2012-12-18",
+      "reaffirmed": "2020-10-09",
+      "aami_copyright_year": 2013,
+      "pages_total": 46,
+      "doi": "10.2345/9781570204784",
+      "isbn": "9781570204784",
+      "url": "https://doi.org/10.2345/9781570204784",
+      "verified_against": [
+        "crossref",
+        "ansi-preview-index-snippet",
+        "aami-product-page-snippet"
+      ],
+      "notes": "Full text paywalled (ANSI preview PDF and AAMI page returned HTTP 403). Crossref lists title 'ANSI/AAMI EC57:2012/(R)2020; Testing and reporting performance results...', publisher AAMI, type book, issued 2013-01. ANSI preview cover snippet: approved 18 Dec 2012, reaffirmed 9 Oct 2020; TOC lists 'Table 3—Beat label classifications......9'. Mapping itself verified via PhysioNet ECG-Kit and secondary sources."
+    },
+    {
+      "id": 8,
+      "key": "silva2026",
+      "role": "core",
+      "authors": [
+        "Guilherme A. L. Silva",
+        "Pedro H. L. Silva",
+        "Gladston J. P. Moreira",
+        "Vander L. de S. Freitas",
+        "Jadson C. Gertrudes",
+        "Eduardo J. da S. Luz"
+      ],
+      "title": "A systematic review of ECG arrhythmia classification: embedded feasibility, adherence to standards, and fair evaluation",
+      "venue": "Research on Biomedical Engineering",
+      "volume": "42",
+      "issue": "3",
+      "article_number": "42",
+      "year": 2026,
+      "online": "2026-07-17",
+      "doi": "10.1007/s42600-026-00485-z",
+      "url": "https://doi.org/10.1007/s42600-026-00485-z",
+      "preprint": "arXiv:2503.07276v1 (10 Mar 2025)",
+      "license": "CC BY 4.0",
+      "verified_against": [
+        "crossref",
+        "openalex",
+        "springer-pdf",
+        "arxiv-html"
+      ],
+      "notes": "Peer-reviewed open-access review; used as the secondary source for the DS1/DS2 lists, paced-record exclusion, imbalance and metrics. Article number 42 in volume 42."
+    },
+    {
+      "id": 9,
+      "key": "sadrawi2017",
+      "role": "core",
+      "authors": [
+        "Muammar Sadrawi",
+        "Chien-Hung Lin",
+        "Yin-Tsong Lin",
+        "Yita Hsieh",
+        "Chia-Chun Kuo",
+        "Jen Chien Chien",
+        "Koichi Haraikawa",
+        "Maysam F. Abbod",
+        "Jiann-Shing Shieh"
+      ],
+      "title": "Arrhythmia Evaluation in Wearable ECG Devices",
+      "venue": "Sensors",
+      "volume": "17",
+      "issue": "11",
+      "article_number": "2445",
+      "year": 2017,
+      "date": "2017-10-25",
+      "doi": "10.3390/s17112445",
+      "pmid": "29068369",
+      "pmcid": "PMC5712868",
+      "url": "https://doi.org/10.3390/s17112445",
+      "verified_against": [
+        "crossref",
+        "pubmed",
+        "pmc-fulltext"
+      ],
+      "notes": "States that Se, +P, FPR are defined for SVEB and VEB evaluation under ANSI/AAMI EC57:2012; Table 2 footnote excludes records 102, 104, 107, 217."
+    },
+    {
+      "id": 10,
+      "key": "luz2016",
+      "role": "core",
+      "authors": [
+        "Eduardo José da S. Luz",
+        "William Robson Schwartz",
+        "Guillermo Cámara-Chávez",
+        "David Menotti"
+      ],
+      "title": "ECG-based heartbeat classification for arrhythmia detection: A survey",
+      "venue": "Computer Methods and Programs in Biomedicine",
+      "volume": "127",
+      "pages": "144-164",
+      "year": 2016,
+      "month": "Apr",
+      "doi": "10.1016/j.cmpb.2015.12.008",
+      "pmid": "26775139",
+      "url": "https://doi.org/10.1016/j.cmpb.2015.12.008",
+      "verified_against": [
+        "crossref",
+        "pubmed"
+      ],
+      "notes": "Survey; cited by silva2026 for patient-specific vs patient-independent evaluation."
+    },
+    {
+      "id": 11,
+      "key": "pollard2026",
+      "role": "optional",
+      "authors": [
+        "Tom Pollard",
+        "Benjamin E. Moody",
+        "Li-wei H. Lehman",
+        "Brian J. Gow",
+        "Chrystinne Fernandes",
+        "Chen Xie",
+        "Alistair Johnson",
+        "Roger G. Mark",
+        "Thomas Heldt"
+      ],
+      "title": "PhysioNet as a global platform for biomedical research",
+      "venue": "Nature Health",
+      "volume": "1",
+      "issue": "8",
+      "pages": "792-795",
+      "year": 2026,
+      "month": "Aug",
+      "doi": "10.1038/s44360-026-00096-z",
+      "url": "https://doi.org/10.1038/s44360-026-00096-z",
+      "verified_against": [
+        "crossref",
+        "physionet-page"
+      ],
+      "notes": "Current PhysioNet platform citation requested on PhysioNet pages; optional."
+    },
+    {
+      "id": 12,
+      "key": "almousa2023",
+      "role": "optional",
+      "authors": [
+        "Amjed Al-Mousa",
+        "Joud Baniissa",
+        "Tala Hashem",
+        "Tala Ibraheem"
+      ],
+      "title": "Enhanced electrocardiogram machine learning-based classification with emphasis on fusion and unknown heartbeat classes",
+      "venue": "Digital Health",
+      "volume": "9",
+      "article_number": "20552076231187608",
+      "year": 2023,
+      "doi": "10.1177/20552076231187608",
+      "pmid": "37469959",
+      "pmcid": "PMC10353025",
+      "url": "https://doi.org/10.1177/20552076231187608",
+      "verified_against": [
+        "crossref",
+        "europepmc"
+      ],
+      "notes": "Optional; open-access Table 1 reproduces the five AAMI superclasses (CC BY-NC 4.0)."
+    },
+    {
+      "id": 13,
+      "key": "clifford2017",
+      "role": "caution_not_a_mitbih_reference",
+      "authors": [
+        "Gari D. Clifford",
+        "Chengyu Liu",
+        "Benjamin Moody",
+        "Li-wei Lehman",
+        "Ikaro Silva",
+        "Qiao Li",
+        "Alistair Johnson",
+        "Roger Mark"
+      ],
+      "title": "AF Classification from a Short Single Lead ECG Recording: the PhysioNet Computing in Cardiology Challenge 2017",
+      "venue": "Computing in Cardiology (CinC) 2017",
+      "pages": "1-4",
+      "year": 2017,
+      "doi": "10.22489/CinC.2017.065-469",
+      "url": "https://doi.org/10.22489/CinC.2017.065-469",
+      "verified_against": [
+        "crossref",
+        "physionet-challenge-2017-page"
+      ],
+      "notes": "NOT MIT-BIH: AliveCor single-lead recordings, 8,528 training / 3,658 test, 9-61 s, 300 Hz, 4 AF-oriented classes. Listed only to prevent confusion."
+    }
+  ],
+  "dataset": {
+    "title": "MIT-BIH Arrhythmia Database",
+    "version": "1.0.0",
+    "doi": "10.13026/C2F305",
+    "latest_doi_displayed_on_page": "10.13026/dwn9-vt73",
+    "doi_url": "https://doi.org/10.13026/C2F305",
+    "landing_page": "https://physionet.org/content/mitdb/1.0.0/",
+    "license": "Open Data Commons Attribution License v1.0 (ODC-By 1.0)",
+    "license_url": "https://physionet.org/content/mitdb/view-license/1.0.0/",
+    "publisher": "PhysioNet",
+    "publication_year": 2005,
+    "published": "2005-02-24",
+    "rrid": "SCR_007345",
+    "facts": {
+      "n_records": 48,
+      "n_subjects": 47,
+      "same_subject_records": [
+        201,
+        202
+      ],
+      "n_leads": 2,
+      "fs_hz": 360,
+      "samples_per_channel": 650000,
+      "duration_seconds": 1805.5555555555557,
+      "duration_minutes": 30.092592592592595,
+      "adc_bits": 11,
+      "input_range_mV": 10,
+      "adc_span_description": "unipolar ADC, +-5 mV range, codes 0..2047, 1024 = 0 V",
+      "adc_gain_units_per_mV": 200,
+      "baseline": 1024,
+      "wfdb_format": "212",
+      "beat_annotations_approx_reported": 110000,
+      "beat_annotations_actual": 109494,
+      "total_annotation_markers_actual": 112647,
+      "nonbeat_annotations_actual": 3153,
+      "collection_years": "1975-1979",
+      "first_distributed": 1980,
+      "source_recordings": "approximately 4,000 24-hour ambulatory ECG recordings; 23 random + 25 selected for uncommon arrhythmias",
+      "subjects_demographics": "25 men aged 32-89, 22 women aged 23-89",
+      "lead_labels_across_both_channels": {
+        "MLII": 46,
+        "V1": 40,
+        "V5": 5,
+        "V2": 4,
+        "V4": 1
+      }
+    },
+    "analog_tape_and_digitization": {
+      "source": "MIT-BIH Arrhythmia Database Directory, Introduction ('Analog recording and playback', 'Digitization'); PhysioNet page usage notes",
+      "recorders": "nine Del Mar Avionics model 445 two-channel analog recorders; playback on Del Mar Avionics model 660",
+      "analog_passband_hz": "0.1-100",
+      "interchannel_skew": "as great as 40 ms for some analog recorders",
+      "adc": "unipolar, 11-bit resolution over +-5 mV range; 0..2047; 1024 = zero volts",
+      "original_storage": "11-bit samples originally recorded in 8-bit first difference format",
+      "notes": "The source signals are analog tape recordings digitised later; PhysioNet usage notes warn of analog tape artifacts and interchannel timing skew."
+    },
+    "header_scan_all_48": {
+      "fs_values": [
+        360
+      ],
+      "n_sig_values": [
+        2
+      ],
+      "sig_len_values": [
+        650000
+      ],
+      "adc_gain_values": [
+        200.0
+      ],
+      "adc_res_values": [
+        11
+      ],
+      "baseline_values": [
+        1024
+      ],
+      "format_values": [
+        "212"
+      ],
+      "method": "wfdb 6.3.0 rdheader over data/mitdb/*.hea, 2026-12-16"
+    }
+  },
+  "protocol": {
+    "source": "de Chazal, O'Dwyer & Reilly 2004 (IEEE TBME 51(7):1196-1206), as reported by Silva et al. 2026 review Section 4; exclusion corroborated by Sadrawi et al. 2017 Table 2 footnote and by direct annotation scan",
+    "ds1": [
+      101,
+      106,
+      108,
+      109,
+      112,
+      114,
+      115,
+      116,
+      118,
+      119,
+      122,
+      124,
+      201,
+      203,
+      205,
+      207,
+      208,
+      209,
+      215,
+      220,
+      223,
+      230
+    ],
+    "ds2": [
+      100,
+      103,
+      105,
+      111,
+      113,
+      117,
+      121,
+      123,
+      200,
+      202,
+      210,
+      212,
+      213,
+      214,
+      219,
+      221,
+      222,
+      228,
+      231,
+      232,
+      233,
+      234
+    ],
+    "excluded_paced": [
+      102,
+      104,
+      107,
+      217
+    ],
+    "all_records_union_count": 48,
+    "direct_access_limitation": "de Chazal 2004 full text could not be read directly (IEEE paywall; TARA green-OA PDF returned HTTP 403 Cloudflare). DS lists are from the peer-reviewed open-access secondary summary Silva et al. 2026; exact count reproduction validates them.",
+    "quotes": {
+      "ds_lists_silva2026": "De Chazal et al. (2004) split MIT-BIH into two non-overlapping patient sets. DS1 includes records 101, 106, 108, 109, 112, 114, 115, 116, 118, 119, 122, 124, 201, 203, 205, 207, 208, 209, 215, 220, 223, and 230. DS2 includes records 100, 103, 105, 111, 113, 117, 121, 123, 200, 202, 210, 212, 213, 214, 219, 221, 222, 228, 231, 232, 233, and 234.",
+      "paced_exclusion_silva2026": "To follow ANSI/AAMI recommendations, records containing paced beats (102, 104, 107, and 217) should be excluded.",
+      "same_subject_silva2026": "A special case is records 201 and 202, which come from the same subject but are placed in different sets; the remaining records correspond to distinct patients.",
+      "same_subject_physionet": "For subject-independent evaluation, records 201 and 202 should be assigned to the same partition because they originate from the same subject.",
+      "sadrawi2017_table2_footnote": "** = exclude records 102, 104, 107, 217"
+    },
+    "counts_annotation_level": {
+      "DS1": {
+        "N": 45866,
+        "S": 944,
+        "V": 3788,
+        "F": 415,
+        "Q": 8,
+        "total": 51021
+      },
+      "DS2": {
+        "N": 44259,
+        "S": 1837,
+        "V": 3221,
+        "F": 388,
+        "Q": 7,
+        "total": 49712
+      },
+      "DS1+DS2": {
+        "N": 90125,
+        "S": 2781,
+        "V": 7009,
+        "F": 803,
+        "Q": 15,
+        "total": 100733
+      },
+      "excluded_paced": {
+        "N": 506,
+        "S": 0,
+        "V": 227,
+        "F": 0,
+        "Q": 8028,
+        "total": 8761
+      },
+      "all48": {
+        "N": 90631,
+        "S": 2781,
+        "V": 7236,
+        "F": 803,
+        "Q": 8043,
+        "total": 109494
+      }
+    },
+    "percentages_44": {
+      "N": 89.4692,
+      "S": 2.7608,
+      "V": 6.958,
+      "F": 0.7972,
+      "Q": 0.0149
+    },
+    "percentages_ds1": {
+      "N": 89.896,
+      "S": 1.85,
+      "V": 7.424,
+      "F": 0.813,
+      "Q": 0.016
+    },
+    "percentages_ds2": {
+      "N": 89.031,
+      "S": 3.695,
+      "V": 6.479,
+      "F": 0.78,
+      "Q": 0.014
+    },
+    "count_crosscheck": "Independent wfdb scan (2026-12-16) with the DS lists and AAMI mapping reproduces exactly the class counts in Silva et al. 2026 Table 3 (reproducing de Chazal 2004): DS1 45866/944/3788/415/8=51021; DS2 44259/1837/3221/388/7=49712. Matches results/dataset_class_counts.csv and docs/eda_summary.md.",
+    "caveats": [
+      "201 and 202 are the same subject but are placed in DS1 and DS2 by the standard split; records are disjoint but the split is not strictly subject-disjoint. PhysioNet recommends grouping 201 and 202 for subject-independent evaluation.",
+      "The split was designed (started from odd/even records and exchanged records for class balance), not random.",
+      "In the 44-record protocol Q has only 15 unclassifiable beats; all paced beats live in the four excluded records.",
+      "de Chazal 2004 used ANSI/AAMI EC57:1998; current standard is EC57:2012 (same five classes)."
+    ],
+    "eda_usable_beats": {
+      "DS1": 50977,
+      "DS2": 49668,
+      "total": 100645,
+      "source": "results/dataset_class_counts.csv; after fixed-window and previous/next-RR validity; modelling must use its own usable-beat counts"
+    }
+  },
+  "mapping": {
+    "used_in_project": {
+      "N": [
+        "N",
+        "L",
+        "R",
+        "e",
+        "j"
+      ],
+      "S": [
+        "A",
+        "a",
+        "J",
+        "S"
+      ],
+      "V": [
+        "V",
+        "E"
+      ],
+      "F": [
+        "F"
+      ],
+      "Q": [
+        "/",
+        "f",
+        "Q"
+      ]
+    },
+    "descriptions": {
+      "N": "Normal beat; left bundle branch block beat; right bundle branch block beat; atrial escape beat; nodal (junctional) escape beat",
+      "S": "Atrial premature beat; aberrated atrial premature beat; nodal (junctional) premature beat; supraventricular premature/ectopic beat",
+      "V": "Premature ventricular contraction; ventricular escape beat",
+      "F": "Fusion of ventricular and normal beat",
+      "Q": "Paced beat; fusion of paced and normal beat; unclassifiable beat"
+    },
+    "extra_wfdb_symbols_not_in_mitbih": {
+      "r": {
+        "meaning": "R-on-T premature ventricular contraction",
+        "occurs_in_mitbih_48": false,
+        "ecgkit_aami_mapping": "V"
+      },
+      "B": {
+        "meaning": "Bundle branch block beat (unspecified)",
+        "occurs_in_mitbih_48": false,
+        "ecgkit_aami_mapping": "N"
+      },
+      "n": {
+        "meaning": "Supraventricular escape beat (atrial or nodal)",
+        "occurs_in_mitbih_48": false,
+        "ecgkit_aami_mapping": "N"
+      },
+      "?": {
+        "meaning": "Beat not classified during learning",
+        "occurs_in_mitbih_48": false,
+        "ecgkit_aami_mapping": "excluded (NoAAMI)"
+      },
+      "P": {
+        "meaning": "Not a WFDB beat annotation code; PhysioNet uses '/' for paced beat, 'p' is P-wave peak, '(P' is paced-rhythm rhythm annotation",
+        "occurs_in_mitbih_48": false,
+        "ecgkit_aami_mapping": "n/a"
+      }
+    },
+    "sources": [
+      "PhysioNet annotation dictionary https://archive.physionet.org/physiobank/annotations.shtml (symbol meanings)",
+      "PhysioNet ECG-Kit 1.0 AnnotationFilterConvert.m https://www.physionet.org/content/ecgkit/1.0/common/AnnotationFilterConvert.m (explicit EC57 AAMI mapping)",
+      "Silva et al. 2026 Table 1 (secondary; uses 'P or /' and 'U' notation – not standard WFDB codes)",
+      "Al-Mousa et al. 2023 Table 1 (secondary; optional reference)",
+      "de Chazal et al. 2004 abstract (five EC57:1998 classes); full Table I not read directly",
+      "ANSII/AAMI EC57:2012 full text not read (paywall); ANSI preview TOC lists Table 3 'Beat label classifications' p.9"
+    ],
+    "caveats": [
+      "The exact wording of EC57:2012 Table 3 could not be read; mapping is verified through PhysioNet's ECG-Kit implementation, secondary peer-reviewed tables and exact count consistency with de Chazal's reported totals.",
+      "Do not write 'P or /' or 'U' as WFDB symbols: paced beat is '/', unclassifiable beat is 'Q'.",
+      "'x' (non-conducted P-wave) and '!' (ventricular flutter wave) are non-beat annotations in the PhysioNet dictionary (193 + 472 occurrences here); exclude them from beat counts although some papers fold them into S or V.",
+      "ECG-Kit also offers an 'AAMI2' variant merging F into V; the project uses the five-class AAMI scheme."
+    ]
+  },
+  "symbol_scan": {
+    "source": "wfdb 6.3.0 rdann scan of data/mitdb/*.atr (48 records), 2026-12-16; agrees with results/dataset_class_counts.csv and docs/eda_summary.md",
+    "beat_symbol_counts_all48": {
+      "N": 75052,
+      "L": 8075,
+      "R": 7259,
+      "V": 7130,
+      "/": 7028,
+      "A": 2546,
+      "f": 982,
+      "F": 803,
+      "j": 229,
+      "a": 150,
+      "E": 106,
+      "J": 83,
+      "Q": 33,
+      "e": 16,
+      "S": 2
+    },
+    "beat_symbols_total": 109494,
+    "nonbeat_symbol_counts_all48": {
+      "+": 1291,
+      "~": 616,
+      "!": 472,
+      "\"": 437,
+      "x": 193,
+      "|": 132,
+      "[": 6,
+      "]": 6
+    },
+    "nonbeat_symbols_total": 3153,
+    "annotation_markers_total": 112647,
+    "absent_symbols": [
+      "r",
+      "B",
+      "n",
+      "?",
+      "P"
+    ],
+    "paced_symbols_by_record": {
+      "102": {
+        "/": 2028,
+        "f": 56,
+        "Q": 0,
+        "N": 99,
+        "V": 4
+      },
+      "104": {
+        "/": 1380,
+        "f": 666,
+        "Q": 18,
+        "N": 163,
+        "V": 2
+      },
+      "107": {
+        "/": 2078,
+        "f": 0,
+        "Q": 0,
+        "N": 0,
+        "V": 59
+      },
+      "217": {
+        "/": 1542,
+        "f": 260,
+        "Q": 0,
+        "N": 244,
+        "V": 162
+      }
+    }
+  },
+  "claims": [
+    {
+      "claim": "MIT-BIH v1.0.0 has 48 records from 47 subjects, 2 leads, 360 Hz, ~30 min each",
+      "verdict": "supported",
+      "evidence": "PhysioNet page; DataCite; all 48 WFDB headers (650000 samples = 30.09 min)"
+    },
+    {
+      "claim": "MIT-BIH was digitised from analog tape; 11-bit ADC over 10 mV; gain 200 ADC units/mV",
+      "verdict": "supported",
+      "evidence": "PhysioNet page abstract/usage notes; MIT-BIH Directory Introduction (analog recorders, ±5 mV, 0..2047, 1024=0V); all 48 headers adc_gain=200"
+    },
+    {
+      "claim": "Classes are severely imbalanced; F and Q are very rare",
+      "verdict": "supported",
+      "evidence": "DS1+DS2 counts: N 90125 (89.47%), S 2781 (2.76%), V 7009 (6.96%), F 803 (0.80%), Q 15 (0.015%); review says accuracy can be biased by majority class",
+      "suggested_wording": "N accounts for 89.5% of the 100,733 annotation-level beats; F (803, 0.80%) and Q (15, 0.015%) are rare; report per-class metrics and support."
+    },
+    {
+      "claim": "Patient-independent/inter-patient evaluation avoids identity leakage",
+      "verdict": "supported_with_caveat",
+      "evidence": "de Chazal 2004; Silva 2026 §4; Luz 2016; PHYSIONET: records 201 and 202 are the same subject but lie in DS1 and DS2 respectively",
+      "suggested_wording": "We use the de Chazal inter-patient (record-disjoint) split to reduce patient-specific leakage; as a known limitation, records 201 and 202 are from one subject and lie on opposite sides of the split (PhysioNet recommends grouping them for strictly subject-independent evaluation)."
+    },
+    {
+      "claim": "Standard metrics are Se, PPV and F1",
+      "verdict": "partly_supported",
+      "evidence": "Se, +P (PPV), FPR are EC57 metrics (Sadrawi 2017; Silva 2026); F1 is common in ML but is not an EC57 metric",
+      "suggested_wording": "We report per-class Se, PPV (+P), FPR (EC57 style), and F1 (harmonic mean of precision and recall; common ML summary, not an EC57 metric), with support counts."
+    },
+    {
+      "claim": "AAMI recommends reporting Se/PPV for VEB",
+      "verdict": "supported_via_secondary_sources",
+      "evidence": "Sadrawi 2017: 'Evaluation of sensitivity (Se), positive predictivity (+P), and false positive rate (FPR) are defined for the evaluation performance of SVEB (i.e., APC) and VEB (i.e., VPC)... All of the evaluations are performed according to ANSI/AAMI EC57:2012.' Silva 2026 lists Se, +P, FPR, Acc as AAMI metrics. EC57:2012 text itself not read.",
+      "suggested_wording": "Following EC57-style reporting practice, we report Se, +P and FPR for the SVEB and VEB classes (cf. Sadrawi et al., 2017), alongside per-class F1 and support."
+    },
+    {
+      "claim": "de Chazal 2004 results: SVEB Se 75.9%, +P 38.5%, FPR 4.7%; VEB Se 77.7%, +P 81.9%, FPR 1.2% (DS2)",
+      "verdict": "supported",
+      "evidence": "PubMed abstract of de Chazal et al. 2004 (PMID 15248536)"
+    },
+    {
+      "claim": "State-of-the-art / outperforms SOTA / best method",
+      "verdict": "avoid",
+      "evidence": "No benchmark experiment was run in task-2; no verified SOTA comparison. Avoid; if a comparator is needed, use the verified de Chazal 2004 numbers clearly labelled as a 2004 result under this protocol."
+    },
+    {
+      "claim": "Pooled class prevalence estimates real-world arrhythmia prevalence",
+      "verdict": "unsupported",
+      "evidence": "PhysioNet: 25 recordings selected for uncommon arrhythmias; pooled results should not be interpreted as estimates of population prevalence"
+    },
+    {
+      "claim": "Our evaluation is fully compliant with ANSI/AAMI EC57:2012",
+      "verdict": "not_established",
+      "evidence": "EC57 formal protocol includes a 5-minute learning period ignored in evaluation and 150 ms beat matching (WFDB guide, bxb implements EC57 §4.3.2). A DS1/DS2 beat-classification split does not by itself implement all of EC57.",
+      "suggested_wording": "We adopt the AAMI EC57 five-class grouping and the de Chazal inter-patient protocol; we do not claim full EC57 compliance."
+    },
+    {
+      "claim": "Records 102, 104, 107, 217 are excluded because they contain paced beats",
+      "verdict": "supported",
+      "evidence": "Silva 2026 §4; Sadrawi 2017 Table 2 footnote; direct scan: '/' and 'f' occur only in these four records"
+    }
+  ],
+  "caveats": [
+    "DS1/DS2 lists verified via a peer-reviewed secondary source (Silva et al. 2026) because de Chazal 2004 full text was paywalled/TARA returned 403; counts reproduce de Chazal's reported totals exactly.",
+    "AAMI EC57:2012 text was not read directly (paywall). Mapping verified via PhysioNet ECG-Kit code, secondary tables, and count consistency. Phrase as 'AAMI EC57 five-class grouping used for MIT-BIH', not a verbatim standard quote.",
+    "Records 201 and 202 are the same subject and lie in DS1 and DS2 respectively; the standard de Chazal split is record-disjoint, not strictly subject-disjoint. PhysioNet recommends keeping them together for subject-independent evaluation.",
+    "A '2006 Physiological Measurement de Chazal & Reilly follow-up' does not exist in PubMed/Crossref searches; use the IEEE TBME 2006 paper (53(12):2535-2543, DOI 10.1109/TBME.2006.883802).",
+    "Pan & Tompkins pages are 230-236, not 230-237 (Crossref + PubMed).",
+    "Goldberger 2000 full title includes the subtitle; pages e215-e220 (PubMed).",
+    "EC57:2012 designation year 2012 (approved 18 Dec 2012, reaffirmed 9 Oct 2020); AAMI's Crossref record shows copyright/issued 2013.",
+    "Cite dataset v1.0.0 as 2005 (DOI 10.13026/C2F305); 'latest' DOI 10.13026/dwn9-vt73 is different.",
+    "PhysioNet/CinC Challenge 2017 is not MIT-BIH (single-lead AliveCor AF task); do not cite it for MIT-BIH facts.",
+    "Modeling counts should use data-eda's 'usable beats' (100,645; DS1 50,977; DS2 49,668), not the annotation-level counts (100,733), when describing the actual classifier inputs.",
+    "F1 is not an EC57 metric; report per-class Se/PPV/FPR/F1 and support. Avoid accuracy-only and SOTA claims."
+  ],
+  "sources": [
+    {
+      "url": "https://physionet.org/content/mitdb/1.0.0/",
+      "what": "dataset facts, citation, DOI, license, usage notes",
+      "status": "fetched 200"
+    },
+    {
+      "url": "https://physionet.org/content/mitdb/view-license/1.0.0/",
+      "what": "ODC-By 1.0 license text",
+      "status": "fetched 200"
+    },
+    {
+      "url": "https://archive.physionet.org/physiobank/database/html/mitdbdir/intro.htm",
+      "what": "analog tape, digitization, ADC details, annotation symbols",
+      "status": "fetched 200"
+    },
+    {
+      "url": "https://archive.physionet.org/physiobank/database/html/mitdbdir/tables.htm",
+      "what": "per-record beat-type tables (independent dataset counts)",
+      "status": "fetched 200"
+    },
+    {
+      "url": "https://archive.physionet.org/physiobank/annotations.shtml",
+      "what": "WFDB annotation code dictionary",
+      "status": "fetched 200"
+    },
+    {
+      "url": "https://www.physionet.org/content/ecgkit/1.0/common/AnnotationFilterConvert.m",
+      "what": "PhysioNet ECG-Kit EC57 AAMI mapping implementation",
+      "status": "fetched 200"
+    },
+    {
+      "url": "https://physionet.org/physiotools/wpg/wpg_67.htm",
+      "what": "WFDB guide: EC57 evaluation, 5-min learning period, 150 ms matching, bxb",
+      "status": "fetched 200"
+    },
+    {
+      "url": "https://physionet.org/content/challenge-2017/1.0.0/",
+      "what": "confirm Challenge 2017 is AliveCor single-lead AF dataset, not MIT-BIH",
+      "status": "fetched 200"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.13026/C2F305",
+      "what": "dataset DOI metadata",
+      "status": "fetched 200"
+    },
+    {
+      "url": "https://api.crossref.org/works/<DOI>",
+      "what": "metadata for every DOI in the reference list",
+      "status": "fetched 200 for each"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=...",
+      "what": "PubMed records 11446209, 15248536, 17153211, 3997178, 10851218, 29068369, 26775139",
+      "status": "fetched 200"
+    },
+    {
+      "url": "https://link.springer.com/content/pdf/10.1007/s42600-026-00485-z.pdf",
+      "what": "published review full text (CC BY 4.0)",
+      "status": "downloaded 200"
+    },
+    {
+      "url": "https://arxiv.org/html/2503.07276v1",
+      "what": "review preprint full text",
+      "status": "fetched 200"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5712868/",
+      "what": "Sadrawi 2017 full text (metric statements, exclusion footnote)",
+      "status": "fetched 200"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4085082/fullTextXML",
+      "what": "BMC 2014 secondary source (exclusion; DS lists contain typos — do not use for lists)",
+      "status": "fetched 200"
+    },
+    {
+      "url": "https://webstore.ansi.org/preview-pages/aami/preview_ansi+aami+ec57-2012+%28r2020%29.pdf",
+      "what": "official ANSI preview of EC57:2012 (cover/TOC only via indexed snippets; direct fetch 403)",
+      "status": "403 direct; cover/TOC via search snippets"
+    },
+    {
+      "url": "https://array.aami.org/doi/10.2345/9781570204784",
+      "what": "AAMI product page (title, 46 pages, copyright 2013; abstract)",
+      "status": "403 direct; metadata via Crossref + indexed snippet"
+    },
+    {
+      "url": "https://www.tara.tcd.ie/bitstream/handle/2262/17623/automatic.pdf?sequence=1",
+      "what": "green-OA copy of de Chazal 2004 (TARA, handle 2262/17623)",
+      "status": "403 Cloudflare; not read"
+    }
+  ]
+}

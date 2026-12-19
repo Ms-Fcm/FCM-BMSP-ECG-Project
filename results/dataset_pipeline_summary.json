@@ -1,0 +1,119 @@
+{
+  "dataset": "MIT-BIH Arrhythmia Database v1.0.0",
+  "doi": "10.13026/C2F305",
+  "fs_hz": 360,
+  "bandpass_hz": [
+    0.5,
+    40.0
+  ],
+  "filter": "Butterworth order 4, SOS, zero-phase sosfiltfilt",
+  "beat_window_s": {
+    "pre_r": 0.25,
+    "post_r": 0.45
+  },
+  "window_samples": 253,
+  "n_features": 218,
+  "n_waveform_points_per_lead": 48,
+  "records_total_in_database": 48,
+  "records_used": 44,
+  "records_excluded_paced": [
+    "102",
+    "104",
+    "107",
+    "217"
+  ],
+  "ds1_records": [
+    "101",
+    "106",
+    "108",
+    "109",
+    "112",
+    "114",
+    "115",
+    "116",
+    "118",
+    "119",
+    "122",
+    "124",
+    "201",
+    "203",
+    "205",
+    "207",
+    "208",
+    "209",
+    "215",
+    "220",
+    "223",
+    "230"
+  ],
+  "ds2_records": [
+    "100",
+    "103",
+    "105",
+    "111",
+    "113",
+    "117",
+    "121",
+    "123",
+    "200",
+    "202",
+    "210",
+    "212",
+    "213",
+    "214",
+    "219",
+    "221",
+    "222",
+    "228",
+    "231",
+    "232",
+    "233",
+    "234"
+  ],
+  "n_annotated_events_44": 103724,
+  "n_unmapped_annotation_events_44": 2991,
+  "unmapped_annotation_symbol_counts_44": {
+    "+": 1173,
+    "|": 131,
+    "~": 573,
+    "x": 193,
+    "!": 472,
+    "[": 6,
+    "]": 6,
+    "\"": 437
+  },
+  "n_mapped_beats_44": 100733,
+  "n_boundary_beats_dropped_44": 88,
+  "n_window_beats_dropped_44": 0,
+  "n_included_beats_44": 100645,
+  "counts_included": {
+    "DS1": {
+      "N": 45824,
+      "S": 943,
+      "V": 3788,
+      "F": 414,
+      "Q": 8
+    },
+    "DS2": {
+      "N": 44218,
+      "S": 1836,
+      "V": 3219,
+      "F": 388,
+      "Q": 7
+    }
+  },
+  "n_included": {
+    "DS1": 50977,
+    "DS2": 49668
+  },
+  "leads": {
+    "note": "Both annotated leads are used as channel 0/channel 1; lead types differ by record as in the MIT-BIH headers.",
+    "unique_lead_pairs": [
+      "MLII + V1",
+      "MLII + V2",
+      "MLII + V4",
+      "MLII + V5",
+      "V5 + MLII"
+    ]
+  }
+}

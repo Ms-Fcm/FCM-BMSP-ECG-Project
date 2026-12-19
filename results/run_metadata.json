@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-12-16T03:46:55.206390+00:00",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python_executable": "E:\\Users\\5888\\Documents\\deepseek-harness\\BMSP-ECG-Project\\.venv\\Scripts\\python.exe",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "sklearn": "1.9.1",
+    "scipy": "1.17.1",
+    "wfdb": "6.3.0",
+    "matplotlib": "3.11.2"
+  },
+  "command": "scripts\\run_pipeline.py",
+  "seed": 42,
+  "cv_folds": 5
+}

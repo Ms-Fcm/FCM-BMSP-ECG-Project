@@ -1,0 +1,146 @@
+{
+  "aami5": {
+    "logreg": {
+      "candidate_id": "logreg__cfg2",
+      "params": {
+        "C": 0.1
+      },
+      "params_json": "{\"C\": 0.1}",
+      "selection_metric": "macro_f1",
+      "selection_basis": "pooled DS1 out-of-fold predictions (5-fold grouped CV)",
+      "oof_selection_value": 0.30890106229572306,
+      "cv_mean": 0.3796070244412533,
+      "cv_std": 0.16850181173087891,
+      "oof_macro_f1": 0.30890106229572306,
+      "oof_veb_f1": 0.4485570316078791,
+      "cv_veb_f1_mean": 0.5380238590247315,
+      "cv_veb_f1_std": 0.3293255637339683,
+      "cv_macro_f1_mean": 0.3796070244412533,
+      "cv_macro_f1_std": 0.16850181173087891,
+      "cv_balanced_accuracy_mean": 0.4313230096109441,
+      "cv_auroc_veb_mean": 0.8825913220754333,
+      "cv_accuracy_mean": 0.7369231843788779
+    },
+    "random_forest": {
+      "candidate_id": "random_forest__cfg1",
+      "params": {
+        "max_features": "sqrt",
+        "min_samples_leaf": 1,
+        "n_estimators": 300
+      },
+      "params_json": "{\"max_features\": \"sqrt\", \"min_samples_leaf\": 1, \"n_estimators\": 300}",
+      "selection_metric": "macro_f1",
+      "selection_basis": "pooled DS1 out-of-fold predictions (5-fold grouped CV)",
+      "oof_selection_value": 0.3553654609998909,
+      "cv_mean": 0.4181185281367047,
+      "cv_std": 0.069610438512623,
+      "oof_macro_f1": 0.3553654609998909,
+      "oof_veb_f1": 0.6748427002239522,
+      "cv_veb_f1_mean": 0.7447310615196848,
+      "cv_veb_f1_std": 0.26225267239152444,
+      "cv_macro_f1_mean": 0.4181185281367047,
+      "cv_macro_f1_std": 0.069610438512623,
+      "cv_balanced_accuracy_mean": 0.43344592301443124,
+      "cv_auroc_veb_mean": 0.9623225549378699,
+      "cv_accuracy_mean": 0.9096947696494546
+    },
+    "hist_gradient_boosting": {
+      "candidate_id": "hist_gradient_boosting__cfg1",
+      "params": {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.08,
+        "max_iter": 220,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      "params_json": "{\"l2_regularization\": 1.0, \"learning_rate\": 0.08, \"max_iter\": 220, \"max_leaf_nodes\": 31, \"min_samples_leaf\": 30}",
+      "selection_metric": "macro_f1",
+      "selection_basis": "pooled DS1 out-of-fold predictions (5-fold grouped CV)",
+      "oof_selection_value": 0.388058064617495,
+      "cv_mean": 0.4556144424270604,
+      "cv_std": 0.07935606801061763,
+      "oof_macro_f1": 0.388058064617495,
+      "oof_veb_f1": 0.7919015299666399,
+      "cv_veb_f1_mean": 0.8211148244334933,
+      "cv_veb_f1_std": 0.17924197681594678,
+      "cv_macro_f1_mean": 0.4556144424270604,
+      "cv_macro_f1_std": 0.07935606801061763,
+      "cv_balanced_accuracy_mean": 0.48019944786081814,
+      "cv_auroc_veb_mean": 0.9856686944633178,
+      "cv_accuracy_mean": 0.9239255683441059
+    },
+    "_best_family": "hist_gradient_boosting"
+  },
+  "veb_binary": {
+    "logreg": {
+      "candidate_id": "logreg__cfg3",
+      "params": {
+        "C": 0.3
+      },
+      "params_json": "{\"C\": 0.3}",
+      "selection_metric": "veb_f1",
+      "selection_basis": "pooled DS1 out-of-fold predictions (5-fold grouped CV)",
+      "oof_selection_value": 0.5143089100872742,
+      "cv_mean": 0.5520950591850674,
+      "cv_std": 0.289450044079417,
+      "oof_macro_f1": 0.7311718274649184,
+      "oof_veb_f1": 0.5143089100872742,
+      "cv_veb_f1_mean": 0.5520950591850674,
+      "cv_veb_f1_std": 0.289450044079417,
+      "cv_macro_f1_mean": 0.7481204555556934,
+      "cv_macro_f1_std": 0.1654104048152389,
+      "cv_balanced_accuracy_mean": 0.7918881738734863,
+      "cv_auroc_veb_mean": 0.8970780701034957,
+      "cv_accuracy_mean": 0.903554691330602
+    },
+    "random_forest": {
+      "candidate_id": "random_forest__cfg2",
+      "params": {
+        "max_features": "sqrt",
+        "min_samples_leaf": 3,
+        "n_estimators": 300
+      },
+      "params_json": "{\"max_features\": \"sqrt\", \"min_samples_leaf\": 3, \"n_estimators\": 300}",
+      "selection_metric": "veb_f1",
+      "selection_basis": "pooled DS1 out-of-fold predictions (5-fold grouped CV)",
+      "oof_selection_value": 0.694663167104112,
+      "cv_mean": 0.7669385129397202,
+      "cv_std": 0.24845090831004202,
+      "oof_macro_f1": 0.8322901009531981,
+      "oof_veb_f1": 0.694663167104112,
+      "cv_veb_f1_mean": 0.7669385129397202,
+      "cv_veb_f1_std": 0.24845090831004202,
+      "cv_macro_f1_mean": 0.8666998644189945,
+      "cv_macro_f1_std": 0.15036228044740663,
+      "cv_balanced_accuracy_mean": 0.8971320797656899,
+      "cv_auroc_veb_mean": 0.9705990146045551,
+      "cv_accuracy_mean": 0.9426714596002224
+    },
+    "hist_gradient_boosting": {
+      "candidate_id": "hist_gradient_boosting__cfg2",
+      "params": {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.05,
+        "max_iter": 350,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      "params_json": "{\"l2_regularization\": 1.0, \"learning_rate\": 0.05, \"max_iter\": 350, \"max_leaf_nodes\": 31, \"min_samples_leaf\": 30}",
+      "selection_metric": "veb_f1",
+      "selection_basis": "pooled DS1 out-of-fold predictions (5-fold grouped CV)",
+      "oof_selection_value": 0.7592458303118201,
+      "cv_mean": 0.7883354259493489,
+      "cv_std": 0.17895164068418037,
+      "oof_macro_f1": 0.8689909766418196,
+      "oof_veb_f1": 0.7592458303118201,
+      "cv_veb_f1_mean": 0.7883354259493489,
+      "cv_veb_f1_std": 0.17895164068418037,
+      "cv_macro_f1_mean": 0.8830288018687643,
+      "cv_macro_f1_std": 0.10201650491922715,
+      "cv_balanced_accuracy_mean": 0.9000850448528217,
+      "cv_auroc_veb_mean": 0.9814683834849365,
+      "cv_accuracy_mean": 0.9602542574685702
+    },
+    "_best_family": "hist_gradient_boosting"
+  }
+}

@@ -1,0 +1,284 @@
+record,split,symbol,description,annotation_type,aami_class,count
+100,DS2,N,Normal beat,beat,N,2239
+100,DS2,A,Atrial premature contraction,beat,S,33
+100,DS2,V,Premature ventricular contraction,beat,V,1
+100,DS2,+,Rhythm change,nonbeat,,1
+101,DS1,N,Normal beat,beat,N,1860
+101,DS1,A,Atrial premature contraction,beat,S,3
+101,DS1,Q,Unclassifiable beat,beat,Q,2
+101,DS1,|,Isolated QRS-like artifact,nonbeat,,4
+101,DS1,~,Signal quality change,nonbeat,,4
+101,DS1,+,Rhythm change,nonbeat,,1
+102,excluded_paced,/,Paced beat,beat,Q,2028
+102,excluded_paced,N,Normal beat,beat,N,99
+102,excluded_paced,f,Fusion of paced and normal beat,beat,Q,56
+102,excluded_paced,V,Premature ventricular contraction,beat,V,4
+102,excluded_paced,+,Rhythm change,nonbeat,,5
+103,DS2,N,Normal beat,beat,N,2082
+103,DS2,A,Atrial premature contraction,beat,S,2
+103,DS2,~,Signal quality change,nonbeat,,6
+103,DS2,+,Rhythm change,nonbeat,,1
+104,excluded_paced,/,Paced beat,beat,Q,1380
+104,excluded_paced,f,Fusion of paced and normal beat,beat,Q,666
+104,excluded_paced,N,Normal beat,beat,N,163
+104,excluded_paced,Q,Unclassifiable beat,beat,Q,18
+104,excluded_paced,V,Premature ventricular contraction,beat,V,2
+104,excluded_paced,+,Rhythm change,nonbeat,,45
+104,excluded_paced,~,Signal quality change,nonbeat,,37
+105,DS2,N,Normal beat,beat,N,2526
+105,DS2,V,Premature ventricular contraction,beat,V,41
+105,DS2,Q,Unclassifiable beat,beat,Q,5
+105,DS2,~,Signal quality change,nonbeat,,88
+105,DS2,|,Isolated QRS-like artifact,nonbeat,,30
+105,DS2,+,Rhythm change,nonbeat,,1
+106,DS1,N,Normal beat,beat,N,1507
+106,DS1,V,Premature ventricular contraction,beat,V,520
+106,DS1,+,Rhythm change,nonbeat,,41
+106,DS1,~,Signal quality change,nonbeat,,30
+107,excluded_paced,/,Paced beat,beat,Q,2078
+107,excluded_paced,V,Premature ventricular contraction,beat,V,59
+107,excluded_paced,~,Signal quality change,nonbeat,,2
+107,excluded_paced,+,Rhythm change,nonbeat,,1
+108,DS1,N,Normal beat,beat,N,1739
+108,DS1,V,Premature ventricular contraction,beat,V,17
+108,DS1,A,Atrial premature contraction,beat,S,4
+108,DS1,F,Fusion of ventricular and normal beat,beat,F,2
+108,DS1,j,Nodal (junctional) escape beat,beat,N,1
+108,DS1,~,Signal quality change,nonbeat,,41
+108,DS1,x,Non-conducted P-wave (blocked APB),nonbeat,,11
+108,DS1,|,Isolated QRS-like artifact,nonbeat,,8
+108,DS1,+,Rhythm change,nonbeat,,1
+109,DS1,L,Left bundle branch block beat,beat,N,2492
+109,DS1,V,Premature ventricular contraction,beat,V,38
+109,DS1,F,Fusion of ventricular and normal beat,beat,F,2
+109,DS1,~,Signal quality change,nonbeat,,2
+109,DS1,+,Rhythm change,nonbeat,,1
+111,DS2,L,Left bundle branch block beat,beat,N,2123
+111,DS2,V,Premature ventricular contraction,beat,V,1
+111,DS2,~,Signal quality change,nonbeat,,8
+111,DS2,+,Rhythm change,nonbeat,,1
+112,DS1,N,Normal beat,beat,N,2537
+112,DS1,A,Atrial premature contraction,beat,S,2
+112,DS1,~,Signal quality change,nonbeat,,10
+112,DS1,+,Rhythm change,nonbeat,,1
+113,DS2,N,Normal beat,beat,N,1789
+113,DS2,a,Aberrated atrial premature beat,beat,S,6
+113,DS2,+,Rhythm change,nonbeat,,1
+114,DS1,N,Normal beat,beat,N,1820
+114,DS1,V,Premature ventricular contraction,beat,V,43
+114,DS1,A,Atrial premature contraction,beat,S,10
+114,DS1,F,Fusion of ventricular and normal beat,beat,F,4
+114,DS1,J,Nodal (junctional) premature beat,beat,S,2
+114,DS1,~,Signal quality change,nonbeat,,7
+114,DS1,+,Rhythm change,nonbeat,,3
+114,DS1,|,Isolated QRS-like artifact,nonbeat,,1
+115,DS1,N,Normal beat,beat,N,1953
+115,DS1,|,Isolated QRS-like artifact,nonbeat,,6
+115,DS1,~,Signal quality change,nonbeat,,2
+115,DS1,+,Rhythm change,nonbeat,,1
+116,DS1,N,Normal beat,beat,N,2302
+116,DS1,V,Premature ventricular contraction,beat,V,109
+116,DS1,A,Atrial premature contraction,beat,S,1
+116,DS1,~,Signal quality change,nonbeat,,8
+116,DS1,+,Rhythm change,nonbeat,,1
+117,DS2,N,Normal beat,beat,N,1534
+117,DS2,A,Atrial premature contraction,beat,S,1
+117,DS2,~,Signal quality change,nonbeat,,3
+117,DS2,+,Rhythm change,nonbeat,,1
+118,DS1,R,Right bundle branch block beat,beat,N,2166
+118,DS1,A,Atrial premature contraction,beat,S,96
+118,DS1,V,Premature ventricular contraction,beat,V,16
+118,DS1,~,Signal quality change,nonbeat,,12
+118,DS1,x,Non-conducted P-wave (blocked APB),nonbeat,,10
+118,DS1,+,Rhythm change,nonbeat,,1
+119,DS1,N,Normal beat,beat,N,1543
+119,DS1,V,Premature ventricular contraction,beat,V,444
+119,DS1,+,Rhythm change,nonbeat,,103
+119,DS1,~,Signal quality change,nonbeat,,4
+121,DS2,N,Normal beat,beat,N,1861
+121,DS2,A,Atrial premature contraction,beat,S,1
+121,DS2,V,Premature ventricular contraction,beat,V,1
+121,DS2,~,Signal quality change,nonbeat,,12
+121,DS2,+,Rhythm change,nonbeat,,1
+122,DS1,N,Normal beat,beat,N,2476
+122,DS1,|,Isolated QRS-like artifact,nonbeat,,2
+122,DS1,+,Rhythm change,nonbeat,,1
+123,DS2,N,Normal beat,beat,N,1515
+123,DS2,V,Premature ventricular contraction,beat,V,3
+123,DS2,+,Rhythm change,nonbeat,,1
+124,DS1,R,Right bundle branch block beat,beat,N,1531
+124,DS1,V,Premature ventricular contraction,beat,V,47
+124,DS1,J,Nodal (junctional) premature beat,beat,S,29
+124,DS1,F,Fusion of ventricular and normal beat,beat,F,5
+124,DS1,j,Nodal (junctional) escape beat,beat,N,5
+124,DS1,A,Atrial premature contraction,beat,S,2
+124,DS1,+,Rhythm change,nonbeat,,13
+124,DS1,~,Signal quality change,nonbeat,,2
+200,DS2,N,Normal beat,beat,N,1743
+200,DS2,V,Premature ventricular contraction,beat,V,826
+200,DS2,A,Atrial premature contraction,beat,S,30
+200,DS2,F,Fusion of ventricular and normal beat,beat,F,2
+200,DS2,+,Rhythm change,nonbeat,,148
+200,DS2,~,Signal quality change,nonbeat,,43
+201,DS1,N,Normal beat,beat,N,1625
+201,DS1,V,Premature ventricular contraction,beat,V,198
+201,DS1,a,Aberrated atrial premature beat,beat,S,97
+201,DS1,A,Atrial premature contraction,beat,S,30
+201,DS1,j,Nodal (junctional) escape beat,beat,N,10
+201,DS1,F,Fusion of ventricular and normal beat,beat,F,2
+201,DS1,J,Nodal (junctional) premature beat,beat,S,1
+201,DS1,x,Non-conducted P-wave (blocked APB),nonbeat,,37
+201,DS1,+,Rhythm change,nonbeat,,35
+201,DS1,~,Signal quality change,nonbeat,,4
+202,DS2,N,Normal beat,beat,N,2061
+202,DS2,A,Atrial premature contraction,beat,S,36
+202,DS2,V,Premature ventricular contraction,beat,V,19
+202,DS2,a,Aberrated atrial premature beat,beat,S,19
+202,DS2,F,Fusion of ventricular and normal beat,beat,F,1
+202,DS2,+,Rhythm change,nonbeat,,8
+202,DS2,|,Isolated QRS-like artifact,nonbeat,,2
+203,DS1,N,Normal beat,beat,N,2529
+203,DS1,V,Premature ventricular contraction,beat,V,444
+203,DS1,Q,Unclassifiable beat,beat,Q,4
+203,DS1,a,Aberrated atrial premature beat,beat,S,2
+203,DS1,F,Fusion of ventricular and normal beat,beat,F,1
+203,DS1,~,Signal quality change,nonbeat,,57
+203,DS1,+,Rhythm change,nonbeat,,45
+203,DS1,|,Isolated QRS-like artifact,nonbeat,,26
+205,DS1,N,Normal beat,beat,N,2571
+205,DS1,V,Premature ventricular contraction,beat,V,71
+205,DS1,F,Fusion of ventricular and normal beat,beat,F,11
+205,DS1,A,Atrial premature contraction,beat,S,3
+205,DS1,+,Rhythm change,nonbeat,,13
+205,DS1,~,Signal quality change,nonbeat,,2
+205,DS1,|,Isolated QRS-like artifact,nonbeat,,1
+207,DS1,L,Left bundle branch block beat,beat,N,1457
+207,DS1,A,Atrial premature contraction,beat,S,107
+207,DS1,E,Ventricular escape beat,beat,V,105
+207,DS1,V,Premature ventricular contraction,beat,V,105
+207,DS1,R,Right bundle branch block beat,beat,N,86
+207,DS1,!,Ventricular flutter wave,nonbeat,,472
+207,DS1,+,Rhythm change,nonbeat,,24
+207,DS1,~,Signal quality change,nonbeat,,15
+207,DS1,[,Start of ventricular flutter/fibrillation,nonbeat,,6
+207,DS1,],End of ventricular flutter/fibrillation,nonbeat,,6
+207,DS1,|,Isolated QRS-like artifact,nonbeat,,2
+208,DS1,N,Normal beat,beat,N,1586
+208,DS1,V,Premature ventricular contraction,beat,V,992
+208,DS1,F,Fusion of ventricular and normal beat,beat,F,373
+208,DS1,Q,Unclassifiable beat,beat,Q,2
+208,DS1,S,Premature or ectopic supraventricular beat,beat,S,2
+208,DS1,+,Rhythm change,nonbeat,,53
+208,DS1,~,Signal quality change,nonbeat,,24
+208,DS1,|,Isolated QRS-like artifact,nonbeat,,8
+209,DS1,N,Normal beat,beat,N,2621
+209,DS1,A,Atrial premature contraction,beat,S,383
+209,DS1,V,Premature ventricular contraction,beat,V,1
+209,DS1,+,Rhythm change,nonbeat,,21
+209,DS1,~,Signal quality change,nonbeat,,19
+209,DS1,|,Isolated QRS-like artifact,nonbeat,,7
+210,DS2,N,Normal beat,beat,N,2423
+210,DS2,V,Premature ventricular contraction,beat,V,194
+210,DS2,a,Aberrated atrial premature beat,beat,S,22
+210,DS2,F,Fusion of ventricular and normal beat,beat,F,10
+210,DS2,E,Ventricular escape beat,beat,V,1
+210,DS2,+,Rhythm change,nonbeat,,17
+210,DS2,~,Signal quality change,nonbeat,,17
+210,DS2,|,Isolated QRS-like artifact,nonbeat,,1
+212,DS2,R,Right bundle branch block beat,beat,N,1825
+212,DS2,N,Normal beat,beat,N,923
+212,DS2,~,Signal quality change,nonbeat,,13
+212,DS2,+,Rhythm change,nonbeat,,1
+212,DS2,|,Isolated QRS-like artifact,nonbeat,,1
+213,DS2,N,Normal beat,beat,N,2641
+213,DS2,F,Fusion of ventricular and normal beat,beat,F,362
+213,DS2,V,Premature ventricular contraction,beat,V,220
+213,DS2,A,Atrial premature contraction,beat,S,25
+213,DS2,a,Aberrated atrial premature beat,beat,S,3
+213,DS2,+,Rhythm change,nonbeat,,43
+214,DS2,L,Left bundle branch block beat,beat,N,2003
+214,DS2,V,Premature ventricular contraction,beat,V,256
+214,DS2,Q,Unclassifiable beat,beat,Q,2
+214,DS2,F,Fusion of ventricular and normal beat,beat,F,1
+214,DS2,+,Rhythm change,nonbeat,,25
+214,DS2,|,Isolated QRS-like artifact,nonbeat,,5
+214,DS2,~,Signal quality change,nonbeat,,4
+214,DS2,"""",Comment annotation,nonbeat,,1
+215,DS1,N,Normal beat,beat,N,3195
+215,DS1,V,Premature ventricular contraction,beat,V,164
+215,DS1,A,Atrial premature contraction,beat,S,3
+215,DS1,F,Fusion of ventricular and normal beat,beat,F,1
+215,DS1,~,Signal quality change,nonbeat,,30
+215,DS1,+,Rhythm change,nonbeat,,5
+215,DS1,"""",Comment annotation,nonbeat,,2
+217,excluded_paced,/,Paced beat,beat,Q,1542
+217,excluded_paced,f,Fusion of paced and normal beat,beat,Q,260
+217,excluded_paced,N,Normal beat,beat,N,244
+217,excluded_paced,V,Premature ventricular contraction,beat,V,162
+217,excluded_paced,+,Rhythm change,nonbeat,,67
+217,excluded_paced,~,Signal quality change,nonbeat,,4
+217,excluded_paced,|,Isolated QRS-like artifact,nonbeat,,1
+219,DS2,N,Normal beat,beat,N,2082
+219,DS2,V,Premature ventricular contraction,beat,V,64
+219,DS2,A,Atrial premature contraction,beat,S,7
+219,DS2,F,Fusion of ventricular and normal beat,beat,F,1
+219,DS2,x,Non-conducted P-wave (blocked APB),nonbeat,,133
+219,DS2,+,Rhythm change,nonbeat,,21
+219,DS2,"""",Comment annotation,nonbeat,,4
+220,DS1,N,Normal beat,beat,N,1954
+220,DS1,A,Atrial premature contraction,beat,S,94
+220,DS1,+,Rhythm change,nonbeat,,17
+220,DS1,~,Signal quality change,nonbeat,,4
+221,DS2,N,Normal beat,beat,N,2031
+221,DS2,V,Premature ventricular contraction,beat,V,396
+221,DS2,+,Rhythm change,nonbeat,,23
+221,DS2,~,Signal quality change,nonbeat,,12
+222,DS2,N,Normal beat,beat,N,2062
+222,DS2,j,Nodal (junctional) escape beat,beat,N,212
+222,DS2,A,Atrial premature contraction,beat,S,208
+222,DS2,J,Nodal (junctional) premature beat,beat,S,1
+222,DS2,+,Rhythm change,nonbeat,,136
+222,DS2,~,Signal quality change,nonbeat,,15
+223,DS1,N,Normal beat,beat,N,2029
+223,DS1,V,Premature ventricular contraction,beat,V,473
+223,DS1,A,Atrial premature contraction,beat,S,72
+223,DS1,e,Atrial escape beat,beat,N,16
+223,DS1,F,Fusion of ventricular and normal beat,beat,F,14
+223,DS1,a,Aberrated atrial premature beat,beat,S,1
+223,DS1,+,Rhythm change,nonbeat,,28
+223,DS1,~,Signal quality change,nonbeat,,10
+228,DS2,N,Normal beat,beat,N,1688
+228,DS2,V,Premature ventricular contraction,beat,V,362
+228,DS2,A,Atrial premature contraction,beat,S,3
+228,DS2,+,Rhythm change,nonbeat,,41
+228,DS2,|,Isolated QRS-like artifact,nonbeat,,24
+228,DS2,~,Signal quality change,nonbeat,,20
+228,DS2,"""",Comment annotation,nonbeat,,3
+230,DS1,N,Normal beat,beat,N,2255
+230,DS1,V,Premature ventricular contraction,beat,V,1
+230,DS1,+,Rhythm change,nonbeat,,207
+230,DS1,~,Signal quality change,nonbeat,,2
+230,DS1,|,Isolated QRS-like artifact,nonbeat,,1
+231,DS2,R,Right bundle branch block beat,beat,N,1254
+231,DS2,N,Normal beat,beat,N,314
+231,DS2,V,Premature ventricular contraction,beat,V,2
+231,DS2,A,Atrial premature contraction,beat,S,1
+231,DS2,"""",Comment annotation,nonbeat,,427
+231,DS2,+,Rhythm change,nonbeat,,11
+231,DS2,x,Non-conducted P-wave (blocked APB),nonbeat,,2
+232,DS2,A,Atrial premature contraction,beat,S,1382
+232,DS2,R,Right bundle branch block beat,beat,N,397
+232,DS2,j,Nodal (junctional) escape beat,beat,N,1
+232,DS2,~,Signal quality change,nonbeat,,35
+232,DS2,+,Rhythm change,nonbeat,,1
+233,DS2,N,Normal beat,beat,N,2230
+233,DS2,V,Premature ventricular contraction,beat,V,831
+233,DS2,F,Fusion of ventricular and normal beat,beat,F,11
+233,DS2,A,Atrial premature contraction,beat,S,7
+233,DS2,+,Rhythm change,nonbeat,,71
+233,DS2,|,Isolated QRS-like artifact,nonbeat,,2
+234,DS2,N,Normal beat,beat,N,2700
+234,DS2,J,Nodal (junctional) premature beat,beat,S,50
+234,DS2,V,Premature ventricular contraction,beat,V,3
+234,DS2,~,Signal quality change,nonbeat,,8
+234,DS2,+,Rhythm change,nonbeat,,3

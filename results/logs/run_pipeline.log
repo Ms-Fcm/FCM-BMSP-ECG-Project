@@ -1,0 +1,206 @@
+11:46:54 | INFO | ==============================================================================
+11:46:54 | INFO | MIT-BIH inter-patient ECG pipeline
+11:46:54 | INFO | Data dir: E:\Users\5888\Documents\deepseek-harness\BMSP-ECG-Project\data\mitdb | results dir: E:\Users\5888\Documents\deepseek-harness\BMSP-ECG-Project\results | seed=42 | folds=5
+11:46:54 | INFO | Python 3.11.9 | numpy 2.4.6 | pandas 3.1.2 | sklearn 1.9.1
+11:46:54 | INFO | Cost-sensitive learning: weight_mode=sqrt_balanced (mean-normalised sqrt inverse-frequency class weights)
+11:46:54 | INFO | Log file: E:\Users\5888\Documents\deepseek-harness\BMSP-ECG-Project\results\logs\run_pipeline.log
+11:46:54 | INFO | Loading cached features: E:\Users\5888\Documents\deepseek-harness\BMSP-ECG-Project\results\cache\features_ds1.joblib
+11:46:54 | INFO | Loading cached features: E:\Users\5888\Documents\deepseek-harness\BMSP-ECG-Project\results\cache\features_ds2.joblib
+11:46:55 | INFO | DS1: X=(50977, 218), class counts={'N': 45824, 'V': 3788, 'S': 943, 'F': 414, 'Q': 8}
+11:46:55 | INFO | DS2: X=(49668, 218), class counts={'N': 44218, 'V': 3219, 'S': 1836, 'F': 388, 'Q': 7}
+11:46:55 | INFO | Grouped CV folds (DS1 only):
+11:46:55 | INFO |   fold 0: val_records=114,118,208,215
+11:46:55 | INFO |   fold 1: val_records=101,116,119,209
+11:46:55 | INFO |   fold 2: val_records=106,108,115,201,205,230
+11:46:55 | INFO |   fold 3: val_records=112,203,207,220
+11:46:55 | INFO |   fold 4: val_records=109,122,124,223
+11:46:55 | INFO | ----------------------------------------------------------------------
+11:46:55 | INFO | CV tuning: aami5 (Five-class AAMI beat classification (N/S/V/F/Q)) | 10 candidates x 5 folds
+11:46:55 | INFO |   [1/10] logreg__cfg1 {"C": 0.03}
+11:47:03 | INFO |     CV aami5 | logreg__cfg1 | fold 0 | n_val=10467 | macro_f1=0.2963 | fit 8.2s
+11:47:06 | INFO |     CV aami5 | logreg__cfg1 | fold 1 | n_val=9261 | macro_f1=0.6621 | fit 2.2s
+11:47:09 | INFO |     CV aami5 | logreg__cfg1 | fold 2 | n_val=12606 | macro_f1=0.3919 | fit 2.9s
+11:47:10 | INFO |     CV aami5 | logreg__cfg1 | fold 3 | n_val=9419 | macro_f1=0.2524 | fit 1.5s
+11:47:12 | INFO |     CV aami5 | logreg__cfg1 | fold 4 | n_val=9224 | macro_f1=0.2679 | fit 1.5s
+11:47:12 | INFO |   [2/10] logreg__cfg2 {"C": 0.1}
+11:47:14 | INFO |     CV aami5 | logreg__cfg2 | fold 0 | n_val=10467 | macro_f1=0.3572 | fit 1.7s
+11:47:16 | INFO |     CV aami5 | logreg__cfg2 | fold 1 | n_val=9261 | macro_f1=0.6612 | fit 1.8s
+11:47:18 | INFO |     CV aami5 | logreg__cfg2 | fold 2 | n_val=12606 | macro_f1=0.3801 | fit 1.7s
+11:47:19 | INFO |     CV aami5 | logreg__cfg2 | fold 3 | n_val=9419 | macro_f1=0.2438 | fit 1.3s
+11:47:21 | INFO |     CV aami5 | logreg__cfg2 | fold 4 | n_val=9224 | macro_f1=0.2558 | fit 1.5s
+11:47:21 | INFO |   [3/10] logreg__cfg3 {"C": 0.3}
+11:47:26 | INFO |     CV aami5 | logreg__cfg3 | fold 0 | n_val=10467 | macro_f1=0.3705 | fit 4.6s
+11:47:29 | INFO |     CV aami5 | logreg__cfg3 | fold 1 | n_val=9261 | macro_f1=0.6552 | fit 2.7s
+11:48:29 | INFO |     CV aami5 | logreg__cfg3 | fold 2 | n_val=12606 | macro_f1=0.3619 | fit 60.3s
+11:48:34 | INFO |     CV aami5 | logreg__cfg3 | fold 3 | n_val=9419 | macro_f1=0.2320 | fit 4.4s
+11:48:36 | INFO |     CV aami5 | logreg__cfg3 | fold 4 | n_val=9224 | macro_f1=0.2494 | fit 2.1s
+11:48:37 | INFO |   [4/10] logreg__cfg4 {"C": 1.0}
+11:48:45 | INFO |     CV aami5 | logreg__cfg4 | fold 0 | n_val=10467 | macro_f1=0.3678 | fit 7.8s
+11:48:53 | INFO |     CV aami5 | logreg__cfg4 | fold 1 | n_val=9261 | macro_f1=0.6433 | fit 8.5s
+11:49:03 | INFO |     CV aami5 | logreg__cfg4 | fold 2 | n_val=12606 | macro_f1=0.3450 | fit 9.8s
+11:49:06 | INFO |     CV aami5 | logreg__cfg4 | fold 3 | n_val=9419 | macro_f1=0.2242 | fit 2.9s
+11:49:09 | INFO |     CV aami5 | logreg__cfg4 | fold 4 | n_val=9224 | macro_f1=0.2638 | fit 2.6s
+11:49:09 | INFO |   [5/10] random_forest__cfg1 {"max_features": "sqrt", "min_samples_leaf": 1, "n_estimators": 300}
+11:49:28 | INFO |     CV aami5 | random_forest__cfg1 | fold 0 | n_val=10467 | macro_f1=0.3876 | fit 18.8s
+11:49:55 | INFO |     CV aami5 | random_forest__cfg1 | fold 1 | n_val=9261 | macro_f1=0.4949 | fit 26.4s
+11:50:18 | INFO |     CV aami5 | random_forest__cfg1 | fold 2 | n_val=12606 | macro_f1=0.4671 | fit 23.0s
+11:50:42 | INFO |     CV aami5 | random_forest__cfg1 | fold 3 | n_val=9419 | macro_f1=0.3175 | fit 23.2s
+11:51:01 | INFO |     CV aami5 | random_forest__cfg1 | fold 4 | n_val=9224 | macro_f1=0.4236 | fit 19.1s
+11:51:01 | INFO |   [6/10] random_forest__cfg2 {"max_features": "sqrt", "min_samples_leaf": 3, "n_estimators": 300}
+11:51:24 | INFO |     CV aami5 | random_forest__cfg2 | fold 0 | n_val=10467 | macro_f1=0.3876 | fit 22.4s
+11:51:50 | INFO |     CV aami5 | random_forest__cfg2 | fold 1 | n_val=9261 | macro_f1=0.5038 | fit 25.3s
+11:52:12 | INFO |     CV aami5 | random_forest__cfg2 | fold 2 | n_val=12606 | macro_f1=0.4639 | fit 22.4s
+11:52:36 | INFO |     CV aami5 | random_forest__cfg2 | fold 3 | n_val=9419 | macro_f1=0.3017 | fit 23.5s
+11:52:57 | INFO |     CV aami5 | random_forest__cfg2 | fold 4 | n_val=9224 | macro_f1=0.4258 | fit 20.3s
+11:52:57 | INFO |   [7/10] random_forest__cfg3 {"max_features": 0.2, "min_samples_leaf": 1, "n_estimators": 300}
+11:54:06 | INFO |     CV aami5 | random_forest__cfg3 | fold 0 | n_val=10467 | macro_f1=0.3782 | fit 68.8s
+11:55:33 | INFO |     CV aami5 | random_forest__cfg3 | fold 1 | n_val=9261 | macro_f1=0.5009 | fit 87.2s
+11:56:51 | INFO |     CV aami5 | random_forest__cfg3 | fold 2 | n_val=12606 | macro_f1=0.4846 | fit 77.2s
+11:58:11 | INFO |     CV aami5 | random_forest__cfg3 | fold 3 | n_val=9419 | macro_f1=0.3064 | fit 79.8s
+11:59:23 | INFO |     CV aami5 | random_forest__cfg3 | fold 4 | n_val=9224 | macro_f1=0.4267 | fit 72.0s
+11:59:24 | INFO |   [8/10] hist_gradient_boosting__cfg1 {"l2_regularization": 1.0, "learning_rate": 0.08, "max_iter": 220, "max_leaf_nodes": 31, "min_samples_leaf": 30}
+11:59:50 | INFO |     CV aami5 | hist_gradient_boosting__cfg1 | fold 0 | n_val=10467 | macro_f1=0.3903 | fit 26.5s
+12:00:21 | INFO |     CV aami5 | hist_gradient_boosting__cfg1 | fold 1 | n_val=9261 | macro_f1=0.5492 | fit 30.2s
+12:00:50 | INFO |     CV aami5 | hist_gradient_boosting__cfg1 | fold 2 | n_val=12606 | macro_f1=0.4803 | fit 29.5s
+12:01:18 | INFO |     CV aami5 | hist_gradient_boosting__cfg1 | fold 3 | n_val=9419 | macro_f1=0.3579 | fit 27.8s
+12:01:46 | INFO |     CV aami5 | hist_gradient_boosting__cfg1 | fold 4 | n_val=9224 | macro_f1=0.5003 | fit 27.7s
+12:01:47 | INFO |   [9/10] hist_gradient_boosting__cfg2 {"l2_regularization": 1.0, "learning_rate": 0.05, "max_iter": 350, "max_leaf_nodes": 31, "min_samples_leaf": 30}
+12:02:14 | INFO |     CV aami5 | hist_gradient_boosting__cfg2 | fold 0 | n_val=10467 | macro_f1=0.3927 | fit 27.2s
+12:02:43 | INFO |     CV aami5 | hist_gradient_boosting__cfg2 | fold 1 | n_val=9261 | macro_f1=0.5480 | fit 28.9s
+12:03:11 | INFO |     CV aami5 | hist_gradient_boosting__cfg2 | fold 2 | n_val=12606 | macro_f1=0.4589 | fit 27.3s
+12:03:38 | INFO |     CV aami5 | hist_gradient_boosting__cfg2 | fold 3 | n_val=9419 | macro_f1=0.3524 | fit 27.4s
+12:04:08 | INFO |     CV aami5 | hist_gradient_boosting__cfg2 | fold 4 | n_val=9224 | macro_f1=0.5007 | fit 29.8s
+12:04:09 | INFO |   [10/10] hist_gradient_boosting__cfg3 {"l2_regularization": 2.0, "learning_rate": 0.08, "max_iter": 220, "max_leaf_nodes": 63, "min_samples_leaf": 20}
+12:04:36 | INFO |     CV aami5 | hist_gradient_boosting__cfg3 | fold 0 | n_val=10467 | macro_f1=0.4022 | fit 26.9s
+12:05:06 | INFO |     CV aami5 | hist_gradient_boosting__cfg3 | fold 1 | n_val=9261 | macro_f1=0.5498 | fit 30.1s
+12:05:34 | INFO |     CV aami5 | hist_gradient_boosting__cfg3 | fold 2 | n_val=12606 | macro_f1=0.4850 | fit 27.5s
+12:06:07 | INFO |     CV aami5 | hist_gradient_boosting__cfg3 | fold 3 | n_val=9419 | macro_f1=0.3218 | fit 32.7s
+12:06:35 | INFO |     CV aami5 | hist_gradient_boosting__cfg3 | fold 4 | n_val=9224 | macro_f1=0.5224 | fit 28.1s
+12:06:36 | INFO | ----------------------------------------------------------------------
+12:06:36 | INFO | CV tuning: veb_binary (Binary ventricular ectopic beat detection (V vs non-V)) | 10 candidates x 5 folds
+12:06:36 | INFO |   [1/10] logreg__cfg1 {"C": 0.03}
+12:06:36 | INFO |     CV veb_binary | logreg__cfg1 | fold 0 | n_val=10467 | veb_f1=0.4339 | fit 0.4s
+12:06:36 | INFO |     CV veb_binary | logreg__cfg1 | fold 1 | n_val=9261 | veb_f1=0.9830 | fit 0.5s
+12:06:37 | INFO |     CV veb_binary | logreg__cfg1 | fold 2 | n_val=12606 | veb_f1=0.5649 | fit 0.4s
+12:06:37 | INFO |     CV veb_binary | logreg__cfg1 | fold 3 | n_val=9419 | veb_f1=0.3098 | fit 0.3s
+12:06:38 | INFO |     CV veb_binary | logreg__cfg1 | fold 4 | n_val=9224 | veb_f1=0.2596 | fit 0.4s
+12:06:38 | INFO |   [2/10] logreg__cfg2 {"C": 0.1}
+12:06:38 | INFO |     CV veb_binary | logreg__cfg2 | fold 0 | n_val=10467 | veb_f1=0.5751 | fit 0.6s
+12:06:39 | INFO |     CV veb_binary | logreg__cfg2 | fold 1 | n_val=9261 | veb_f1=0.9839 | fit 0.6s
+12:06:40 | INFO |     CV veb_binary | logreg__cfg2 | fold 2 | n_val=12606 | veb_f1=0.5802 | fit 0.6s
+12:06:40 | INFO |     CV veb_binary | logreg__cfg2 | fold 3 | n_val=9419 | veb_f1=0.3131 | fit 0.4s
+12:06:41 | INFO |     CV veb_binary | logreg__cfg2 | fold 4 | n_val=9224 | veb_f1=0.2500 | fit 0.5s
+12:06:41 | INFO |   [3/10] logreg__cfg3 {"C": 0.3}
+12:06:41 | INFO |     CV veb_binary | logreg__cfg3 | fold 0 | n_val=10467 | veb_f1=0.6714 | fit 0.7s
+12:06:42 | INFO |     CV veb_binary | logreg__cfg3 | fold 1 | n_val=9261 | veb_f1=0.9735 | fit 0.7s
+12:06:43 | INFO |     CV veb_binary | logreg__cfg3 | fold 2 | n_val=12606 | veb_f1=0.5450 | fit 0.6s
+12:06:43 | INFO |     CV veb_binary | logreg__cfg3 | fold 3 | n_val=9419 | veb_f1=0.3067 | fit 0.4s
+12:06:44 | INFO |     CV veb_binary | logreg__cfg3 | fold 4 | n_val=9224 | veb_f1=0.2639 | fit 0.5s
+12:06:44 | INFO |   [4/10] logreg__cfg4 {"C": 1.0}
+12:06:45 | INFO |     CV veb_binary | logreg__cfg4 | fold 0 | n_val=10467 | veb_f1=0.7470 | fit 0.7s
+12:06:45 | INFO |     CV veb_binary | logreg__cfg4 | fold 1 | n_val=9261 | veb_f1=0.9590 | fit 0.7s
+12:06:46 | INFO |     CV veb_binary | logreg__cfg4 | fold 2 | n_val=12606 | veb_f1=0.4559 | fit 0.7s
+12:06:47 | INFO |     CV veb_binary | logreg__cfg4 | fold 3 | n_val=9419 | veb_f1=0.3032 | fit 0.6s
+12:06:47 | INFO |     CV veb_binary | logreg__cfg4 | fold 4 | n_val=9224 | veb_f1=0.2678 | fit 0.6s
+12:06:47 | INFO |   [5/10] random_forest__cfg1 {"max_features": "sqrt", "min_samples_leaf": 1, "n_estimators": 300}
+12:07:07 | INFO |     CV veb_binary | random_forest__cfg1 | fold 0 | n_val=10467 | veb_f1=0.9091 | fit 19.5s
+12:07:29 | INFO |     CV veb_binary | random_forest__cfg1 | fold 1 | n_val=9261 | veb_f1=0.9973 | fit 21.5s
+12:07:49 | INFO |     CV veb_binary | random_forest__cfg1 | fold 2 | n_val=12606 | veb_f1=0.7579 | fit 20.2s
+12:08:08 | INFO |     CV veb_binary | random_forest__cfg1 | fold 3 | n_val=9419 | veb_f1=0.3491 | fit 18.6s
+12:08:28 | INFO |     CV veb_binary | random_forest__cfg1 | fold 4 | n_val=9224 | veb_f1=0.7705 | fit 20.5s
+12:08:28 | INFO |   [6/10] random_forest__cfg2 {"max_features": "sqrt", "min_samples_leaf": 3, "n_estimators": 300}
+12:08:46 | INFO |     CV veb_binary | random_forest__cfg2 | fold 0 | n_val=10467 | veb_f1=0.9082 | fit 18.0s
+12:09:07 | INFO |     CV veb_binary | random_forest__cfg2 | fold 1 | n_val=9261 | veb_f1=0.9955 | fit 20.3s
+12:09:27 | INFO |     CV veb_binary | random_forest__cfg2 | fold 2 | n_val=12606 | veb_f1=0.7890 | fit 20.0s
+12:09:45 | INFO |     CV veb_binary | random_forest__cfg2 | fold 3 | n_val=9419 | veb_f1=0.3503 | fit 17.8s
+12:10:04 | INFO |     CV veb_binary | random_forest__cfg2 | fold 4 | n_val=9224 | veb_f1=0.7917 | fit 19.2s
+12:10:04 | INFO |   [7/10] random_forest__cfg3 {"max_features": 0.2, "min_samples_leaf": 1, "n_estimators": 300}
+12:10:58 | INFO |     CV veb_binary | random_forest__cfg3 | fold 0 | n_val=10467 | veb_f1=0.9260 | fit 54.2s
+12:12:09 | INFO |     CV veb_binary | random_forest__cfg3 | fold 1 | n_val=9261 | veb_f1=0.9955 | fit 70.9s
+12:13:11 | INFO |     CV veb_binary | random_forest__cfg3 | fold 2 | n_val=12606 | veb_f1=0.6972 | fit 61.3s
+12:14:07 | INFO |     CV veb_binary | random_forest__cfg3 | fold 3 | n_val=9419 | veb_f1=0.3378 | fit 56.4s
+12:15:11 | INFO |     CV veb_binary | random_forest__cfg3 | fold 4 | n_val=9224 | veb_f1=0.8600 | fit 63.5s
+12:15:11 | INFO |   [8/10] hist_gradient_boosting__cfg1 {"l2_regularization": 1.0, "learning_rate": 0.08, "max_iter": 220, "max_leaf_nodes": 31, "min_samples_leaf": 30}
+12:15:36 | INFO |     CV veb_binary | hist_gradient_boosting__cfg1 | fold 0 | n_val=10467 | veb_f1=0.8775 | fit 24.7s
+12:15:59 | INFO |     CV veb_binary | hist_gradient_boosting__cfg1 | fold 1 | n_val=9261 | veb_f1=0.9946 | fit 23.5s
+12:16:23 | INFO |     CV veb_binary | hist_gradient_boosting__cfg1 | fold 2 | n_val=12606 | veb_f1=0.7482 | fit 23.4s
+12:16:47 | INFO |     CV veb_binary | hist_gradient_boosting__cfg1 | fold 3 | n_val=9419 | veb_f1=0.4358 | fit 24.3s
+12:17:11 | INFO |     CV veb_binary | hist_gradient_boosting__cfg1 | fold 4 | n_val=9224 | veb_f1=0.8195 | fit 24.1s
+12:17:11 | INFO |   [9/10] hist_gradient_boosting__cfg2 {"l2_regularization": 1.0, "learning_rate": 0.05, "max_iter": 350, "max_leaf_nodes": 31, "min_samples_leaf": 30}
+12:17:38 | INFO |     CV veb_binary | hist_gradient_boosting__cfg2 | fold 0 | n_val=10467 | veb_f1=0.8754 | fit 26.6s
+12:18:02 | INFO |     CV veb_binary | hist_gradient_boosting__cfg2 | fold 1 | n_val=9261 | veb_f1=0.9955 | fit 24.0s
+12:18:25 | INFO |     CV veb_binary | hist_gradient_boosting__cfg2 | fold 2 | n_val=12606 | veb_f1=0.7298 | fit 22.8s
+12:18:49 | INFO |     CV veb_binary | hist_gradient_boosting__cfg2 | fold 3 | n_val=9419 | veb_f1=0.5182 | fit 24.1s
+12:19:14 | INFO |     CV veb_binary | hist_gradient_boosting__cfg2 | fold 4 | n_val=9224 | veb_f1=0.8228 | fit 24.6s
+12:19:14 | INFO |   [10/10] hist_gradient_boosting__cfg3 {"l2_regularization": 2.0, "learning_rate": 0.08, "max_iter": 220, "max_leaf_nodes": 63, "min_samples_leaf": 20}
+12:19:39 | INFO |     CV veb_binary | hist_gradient_boosting__cfg3 | fold 0 | n_val=10467 | veb_f1=0.8996 | fit 25.0s
+12:20:04 | INFO |     CV veb_binary | hist_gradient_boosting__cfg3 | fold 1 | n_val=9261 | veb_f1=0.9955 | fit 24.7s
+12:20:28 | INFO |     CV veb_binary | hist_gradient_boosting__cfg3 | fold 2 | n_val=12606 | veb_f1=0.7380 | fit 24.0s
+12:20:52 | INFO |     CV veb_binary | hist_gradient_boosting__cfg3 | fold 3 | n_val=9419 | veb_f1=0.3952 | fit 24.4s
+12:21:18 | INFO |     CV veb_binary | hist_gradient_boosting__cfg3 | fold 4 | n_val=9224 | veb_f1=0.8194 | fit 25.4s
+12:21:18 | INFO | CV tuning finished in 34.4 min
+12:21:18 | INFO | SELECTED aami5 | logreg | logreg__cfg2 {'C': 0.1} | OOF macro_f1=0.3089 | fold mean 0.3796 +/- 0.1685
+12:21:18 | INFO | SELECTED aami5 | random_forest | random_forest__cfg1 {'max_features': 'sqrt', 'min_samples_leaf': 1, 'n_estimators': 300} | OOF macro_f1=0.3554 | fold mean 0.4181 +/- 0.0696
+12:21:18 | INFO | SELECTED aami5 | hist_gradient_boosting | hist_gradient_boosting__cfg1 {'l2_regularization': 1.0, 'learning_rate': 0.08, 'max_iter': 220, 'max_leaf_nodes': 31, 'min_samples_leaf': 30} | OOF macro_f1=0.3881 | fold mean 0.4556 +/- 0.0794
+12:21:18 | INFO | BEST FAMILY (by DS1 CV only) for aami5: hist_gradient_boosting
+12:21:18 | INFO | SELECTED veb_binary | logreg | logreg__cfg3 {'C': 0.3} | OOF veb_f1=0.5143 | fold mean 0.5521 +/- 0.2895
+12:21:18 | INFO | SELECTED veb_binary | random_forest | random_forest__cfg2 {'max_features': 'sqrt', 'min_samples_leaf': 3, 'n_estimators': 300} | OOF veb_f1=0.6947 | fold mean 0.7669 +/- 0.2485
+12:21:18 | INFO | SELECTED veb_binary | hist_gradient_boosting | hist_gradient_boosting__cfg2 {'l2_regularization': 1.0, 'learning_rate': 0.05, 'max_iter': 350, 'max_leaf_nodes': 31, 'min_samples_leaf': 30} | OOF veb_f1=0.7592 | fold mean 0.7883 +/- 0.1790
+12:21:18 | INFO | BEST FAMILY (by DS1 CV only) for veb_binary: hist_gradient_boosting
+12:21:19 | INFO | DS1 OOF pooled metrics aami5 [hist_gradient_boosting]: macro_f1=0.3881 veb_f1=0.7919
+12:21:20 | INFO | DS1 OOF pooled metrics veb_binary [hist_gradient_boosting]: macro_f1=0.8690 veb_f1=0.7592
+12:21:20 | INFO | ======================================================================
+12:21:20 | INFO | Final training/evaluation: aami5
+12:21:22 | INFO | TEST aami5 | logreg | acc=0.8237 bal_acc=0.3938 macro_f1=0.3420 VEB P/R/F1=0.5181/0.8851/0.6536 AUROC=0.9705
+12:21:47 | INFO | TEST aami5 | random_forest | acc=0.9457 bal_acc=0.4562 macro_f1=0.4862 VEB P/R/F1=0.9049/0.9484/0.9261 AUROC=0.9954
+12:22:18 | INFO | TEST aami5 | hist_gradient_boosting | acc=0.9295 bal_acc=0.5256 macro_f1=0.4743 VEB P/R/F1=0.9230/0.9453/0.9340 AUROC=0.9966
+12:31:46 | INFO |   Bootstrap CI aami5: {'macro_f1': (0.3989, 0.596), 'balanced_accuracy': (0.4005, 0.6095), 'veb_f1': (0.8281, 0.9705), 'veb_recall': (0.8583, 0.9926), 'veb_precision': (0.7996, 0.9688), 'veb_auroc': (0.9915, 0.9997)}
+12:31:46 | INFO | ======================================================================
+12:31:46 | INFO | Final training/evaluation: veb_binary
+12:31:47 | INFO | TEST veb_binary | logreg | acc=0.9467 bal_acc=0.9384 macro_f1=0.8320 VEB P/R/F1=0.5530/0.9289/0.6933 AUROC=0.9807
+12:32:08 | INFO | TEST veb_binary | random_forest | acc=0.9911 bal_acc=0.9509 macro_f1=0.9625 VEB P/R/F1=0.9563/0.9046/0.9298 AUROC=0.9937
+12:32:35 | INFO | TEST veb_binary | hist_gradient_boosting | acc=0.9903 bal_acc=0.9551 macro_f1=0.9597 VEB P/R/F1=0.9346/0.9146/0.9245 AUROC=0.9959
+12:33:21 | INFO |   Bootstrap CI veb_binary: {'veb_f1': (0.8257, 0.9655), 'veb_recall': (0.8272, 0.9795), 'veb_precision': (0.8099, 0.979), 'veb_auroc': (0.9904, 0.9991), 'macro_f1': (0.9109, 0.9816), 'balanced_accuracy': (0.9108, 0.988)}
+12:33:21 | INFO | ======================================================================
+12:33:21 | INFO | Class-weight sensitivity analysis inside DS1 CV (selected family/params, no retuning)
+12:33:49 | INFO | WEIGHT aami5 | hist_gradient_boosting | none           | fold 0 | macro_f1=0.3868 | VEB_F1=0.8934
+12:34:25 | INFO | WEIGHT aami5 | hist_gradient_boosting | none           | fold 1 | macro_f1=0.5051 | VEB_F1=0.9973
+12:34:51 | INFO | WEIGHT aami5 | hist_gradient_boosting | none           | fold 2 | macro_f1=0.4828 | VEB_F1=0.7948
+12:35:17 | INFO | WEIGHT aami5 | hist_gradient_boosting | none           | fold 3 | macro_f1=0.3371 | VEB_F1=0.4496
+12:35:44 | INFO | WEIGHT aami5 | hist_gradient_boosting | none           | fold 4 | macro_f1=0.4542 | VEB_F1=0.7121
+12:36:08 | INFO | WEIGHT aami5 | hist_gradient_boosting | sqrt_balanced  | fold 0 | macro_f1=0.3903 | VEB_F1=0.9144
+12:36:33 | INFO | WEIGHT aami5 | hist_gradient_boosting | sqrt_balanced  | fold 1 | macro_f1=0.5492 | VEB_F1=0.9964
+12:36:57 | INFO | WEIGHT aami5 | hist_gradient_boosting | sqrt_balanced  | fold 2 | macro_f1=0.4803 | VEB_F1=0.7915
+12:37:22 | INFO | WEIGHT aami5 | hist_gradient_boosting | sqrt_balanced  | fold 3 | macro_f1=0.3579 | VEB_F1=0.5289
+12:37:46 | INFO | WEIGHT aami5 | hist_gradient_boosting | sqrt_balanced  | fold 4 | macro_f1=0.5003 | VEB_F1=0.8743
+12:38:09 | INFO | WEIGHT aami5 | hist_gradient_boosting | balanced       | fold 0 | macro_f1=0.3158 | VEB_F1=0.7696
+12:38:33 | INFO | WEIGHT aami5 | hist_gradient_boosting | balanced       | fold 1 | macro_f1=0.5790 | VEB_F1=0.9893
+12:38:57 | INFO | WEIGHT aami5 | hist_gradient_boosting | balanced       | fold 2 | macro_f1=0.4611 | VEB_F1=0.7426
+12:39:21 | INFO | WEIGHT aami5 | hist_gradient_boosting | balanced       | fold 3 | macro_f1=0.3161 | VEB_F1=0.4450
+12:39:44 | INFO | WEIGHT aami5 | hist_gradient_boosting | balanced       | fold 4 | macro_f1=0.4972 | VEB_F1=0.5971
+12:40:09 | INFO | WEIGHT veb_binary | hist_gradient_boosting | none           | fold 0 | macro_f1=0.9346 | VEB_F1=0.8839
+12:40:34 | INFO | WEIGHT veb_binary | hist_gradient_boosting | none           | fold 1 | macro_f1=0.9976 | VEB_F1=0.9955
+12:40:58 | INFO | WEIGHT veb_binary | hist_gradient_boosting | none           | fold 2 | macro_f1=0.8824 | VEB_F1=0.7774
+12:41:22 | INFO | WEIGHT veb_binary | hist_gradient_boosting | none           | fold 3 | macro_f1=0.7344 | VEB_F1=0.5282
+12:41:47 | INFO | WEIGHT veb_binary | hist_gradient_boosting | none           | fold 4 | macro_f1=0.8992 | VEB_F1=0.8088
+12:42:11 | INFO | WEIGHT veb_binary | hist_gradient_boosting | sqrt_balanced  | fold 0 | macro_f1=0.9294 | VEB_F1=0.8754
+12:42:35 | INFO | WEIGHT veb_binary | hist_gradient_boosting | sqrt_balanced  | fold 1 | macro_f1=0.9976 | VEB_F1=0.9955
+12:42:58 | INFO | WEIGHT veb_binary | hist_gradient_boosting | sqrt_balanced  | fold 2 | macro_f1=0.8572 | VEB_F1=0.7298
+12:43:22 | INFO | WEIGHT veb_binary | hist_gradient_boosting | sqrt_balanced  | fold 3 | macro_f1=0.7245 | VEB_F1=0.5182
+12:43:47 | INFO | WEIGHT veb_binary | hist_gradient_boosting | sqrt_balanced  | fold 4 | macro_f1=0.9065 | VEB_F1=0.8228
+12:44:11 | INFO | WEIGHT veb_binary | hist_gradient_boosting | balanced       | fold 0 | macro_f1=0.8824 | VEB_F1=0.7956
+12:44:34 | INFO | WEIGHT veb_binary | hist_gradient_boosting | balanced       | fold 1 | macro_f1=0.9981 | VEB_F1=0.9964
+12:44:56 | INFO | WEIGHT veb_binary | hist_gradient_boosting | balanced       | fold 2 | macro_f1=0.8561 | VEB_F1=0.7288
+12:45:20 | INFO | WEIGHT veb_binary | hist_gradient_boosting | balanced       | fold 3 | macro_f1=0.6275 | VEB_F1=0.3810
+12:45:44 | INFO | WEIGHT veb_binary | hist_gradient_boosting | balanced       | fold 4 | macro_f1=0.9235 | VEB_F1=0.8555
+12:45:44 | INFO | ======================================================================
+12:45:44 | INFO | Feature-view ablation (same selected family/hyperparameters per task; no re-tuning)
+12:46:12 | INFO | ABLATION aami5 | rr_morph   | n_feat=218 | macro_f1=0.4743 | VEB F1=0.9340 | VEB recall=0.9453 | AUROC=0.9966
+12:46:39 | INFO | ABLATION aami5 | morph_only | n_feat=208 | macro_f1=0.3911 | VEB F1=0.6476 | VEB recall=0.8916 | AUROC=0.9764
+12:46:41 | INFO | ABLATION aami5 | rr_only    | n_feat= 10 | macro_f1=0.3498 | VEB F1=0.7007 | VEB recall=0.7863 | AUROC=0.9621
+12:47:07 | INFO | ABLATION veb_binary | rr_morph   | n_feat=218 | macro_f1=0.9597 | VEB F1=0.9245 | VEB recall=0.9146 | AUROC=0.9959
+12:47:33 | INFO | ABLATION veb_binary | morph_only | n_feat=208 | macro_f1=0.8318 | VEB F1=0.6909 | VEB recall=0.8633 | AUROC=0.9795
+12:47:35 | INFO | ABLATION veb_binary | rr_only    | n_feat= 10 | macro_f1=0.8438 | VEB F1=0.7105 | VEB recall=0.8027 | AUROC=0.9635
+12:47:35 | INFO | OOF-threshold sensitivity: best OOF threshold=0.83, DS2 F1=0.9240 vs fixed-0.5 F1=0.9245
+12:47:35 | INFO | Total pipeline wall time: 60.7 min
+12:47:35 | INFO | Artifacts written to E:\Users\5888\Documents\deepseek-harness\BMSP-ECG-Project\results
